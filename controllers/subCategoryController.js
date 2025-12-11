@@ -69,14 +69,14 @@ exports.updateSubCategory = async (req, res) => {
       return res.status(404).json({ message: `SubCategory not found` });
     }
 
-    // Update only provided fields
+    
     if (req.body?.name) mySubCategory.name = req.body.name;
     if (req.body?.desc) mySubCategory.desc = req.body.desc;
     if (req.body?.category) mySubCategory.category = req.body.category;
     if (req.body?.slug) mySubCategory.slug = req.body.slug;
     if (req.body?.isDeleted) mySubCategory.isDeleted = req.body.isDeleted;
 
-    // Update image if uploaded
+    
     if (req.file && req.file.filename) {
       mySubCategory.imgUrl = req.file.filename;
     }

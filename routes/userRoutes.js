@@ -7,6 +7,6 @@ const {authenticate} = require('../midleware/authanticate')
 
 router.post('/',express.urlencoded(),addUser('user'))
 // router.post('/addAdmin', authenticate,addUser('admin'))
-router.get('/',authorize('admin') ,authenticate,getAllUsers)
+router.get('/',authenticate,authorize('admin'),getAllUsers)
 
 module.exports = router

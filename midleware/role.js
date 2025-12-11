@@ -1,6 +1,8 @@
 exports.authorize=(...allwedRoles)=>{
     return (req,res,next)=>{
 const role = req.user.role;
+console.log(role);
+
 if(allwedRoles.includes(role)){
     return next();
 }

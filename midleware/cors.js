@@ -28,7 +28,7 @@ const corsOptions={
 
     methods:['GET','POST','PUT','DELETE','PATCH'],
 
-    alloweHeaders:['Content-Type','Authorization']
+    allowedHeaders:['Content-Type','Authorization']
 
 }
 

@@ -32,7 +32,8 @@ const userSchema = new mongoose.Schema({
         unique:true
     },
     count:{
-        type:Number
+        type:Number,
+        default:0
     }
 
 },

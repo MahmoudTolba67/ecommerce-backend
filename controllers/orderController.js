@@ -30,6 +30,8 @@ exports.createOrder = catchAsync(async (req, res) => {
     const userId = req.user._id;
 
     const { error, value } = CreateOrder.validate(req.body, { abortEarly: false });
+    console.log(req.body,error?.details);
+    
     if (error) return res.status(400).json({ errors: error.details });
  
     value.user._id = userId;

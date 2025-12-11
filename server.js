@@ -4,8 +4,8 @@ const path = require('path');
 const cors = require('cors')
 const port = process.env.port;
 const app = express()
-app.use(express.json())
 app.use(require('./midleware/cors'))
+app.use(express.json())
 app.use(express.urlencoded({ extended: true }));
 const connectDb= require('./congfig/configDb');
 connectDb();

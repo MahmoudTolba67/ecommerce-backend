@@ -27,7 +27,7 @@ exports.login = async (req, res) => {
         }
 
         const token = signToken(user);
-        res.status(200).json({ message: "Login successful", token });
+        res.status(200).json({ message: "Login successful", data:token });
 
     } catch (err) {
         res.status(500).json({ error: err.message });

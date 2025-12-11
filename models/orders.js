@@ -12,7 +12,7 @@ const UserSchema=new mongoose.Schema({
 })
 const orderSchema=new mongoose.Schema({
     user:{type:UserSchema},
-    prodcuts:[{type:ProductsSchema,require:true}],
+    products:[{type:ProductsSchema,require:true}],
     totalPrice:Number,
     status:{
         type:String,
